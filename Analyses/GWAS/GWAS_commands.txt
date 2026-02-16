@@ -1,0 +1,12 @@
+#rMVP can accept plink file format as input
+#Convert from vcf to plink format
+path/to/bin/plink --vcf file.vcf.gz --make-bed --vcf-half-call missing --allow-extra-chr --allow-no-sex --out gwas_input
+
+#LD pruning
+path/to/bin/plink --bfile gwas_input --double-id --allow-extra-chr --set-missing-var-ids @:# --indep-pairwise 50 10 0.2 --out gwas_input_pruned
+
+#Optional:PCA. PCA can be computed using plink, and rMVP can be supplied with eigenvectors (gwas_pca.eigenvec) computed by plink as covariate for GWAS analysis (if needed).
+path/to/bin/plink --bfile gwas_input --double-id --allow-extra-chr --set-missing-var-ids @:# --extract gwas_input_pruned.prune.in --pca --out gwas_pca
+
+
+
