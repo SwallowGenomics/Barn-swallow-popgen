@@ -1,0 +1,12 @@
+dataset	platform	italy_n	spain_n	israel_n	total_n	notes
+HiFi_SV_discovery_baseline	PacBio_HiFi	47	39	41	127	122 newly sequenced HiFi libraries + 5 published Italian HiFi samples (Secomandi et al. 2023)
+Filtered_SV_DUP	PacBio_HiFi	47	36	41	124	Excluded samples with >60% missing duplication genotypes
+Filtered_SV_INS	PacBio_HiFi	46	36	39	121	Excluded samples with >60% missing insertion genotypes
+Filtered_SV_INV	PacBio_HiFi	47	35	39	121	Excluded samples with >60% missing inversion genotypes
+Filtered_SV_DEL	PacBio_HiFi	45	33	39	117	Excluded samples with >60% missing deletion genotypes
+HiFi_SNP_phased	PacBio_HiFi	43	26	37	106	Excluded 21 HiFi samples with >60% missing SNP genotypes
+Combined_SNP_primary	PacBio_HiFi_plus_8_Spanish_Illumina	43	34	37	114	106 HiFi SNP samples + 8 low-coverage Spanish samples resequenced on Illumina
+Unrelated_SNP_PCA_ADMIXTURE	PacBio_HiFi_plus_8_Spanish_Illumina	42	32	34	108	Excluded 6 individuals with kinship > 0.1 (A76, S42, S49, A10, A13, A55)
+Global_WGS_PCA_ADMIXTURE	Combined_plus_public_WGS	NA	NA	NA	267	108 unrelated newly sequenced + 159 public WGS samples (60,374 shared SNPs)
+Balanced_SFS_and_BayesAss3	PacBio_HiFi	26	26	26	78	Randomly subsampled to match smallest HiFi population (26 Spanish HiFi)
+GWAS_first_egg_laying_date	Illumina_46_plus_HiFi_1	47	0	0	47	First-year breeding Italian females standardized by region and year (Stardep_z)
